@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://127.0.0.1:5000/register
+description: ""
+url: http://127.0.0.1:5000/register?Content-type=application/json
+method: POST
+queryParams:
+  Content-type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\": \"bharath\",\r
+
+    \    \"email\": \"bharath@gmail.com\",\r
+
+    \    \"password\": \"password123\"\r
+
+    }"
+order: 1785564007623
