@@ -1,8 +1,9 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "https://your-backend-name.onrender.com"
+    baseURL: "https://password-manager-backend-d41q.onrender.com"
 });
+
 
 // Automatically attach JWT token to every request
 api.interceptors.request.use(
